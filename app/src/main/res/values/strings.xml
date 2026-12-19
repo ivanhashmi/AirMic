@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">AirMic</string>
+    <string name="notification_channel_name">Live Microphone</string>
+    <string name="notification_channel_desc">Keeps live microphone audio routing active while hosting.</string>
+    <string name="notification_title_live">AirMic is LIVE</string>
+    <string name="notification_title_muted">AirMic Ready (Muted)</string>
+    <string name="notification_text_live">Broadcasting microphone to speaker</string>
+    <string name="notification_text_muted">Tap to return to AirMic</string>
+    <string name="notification_action_stop">Stop</string>
+</resources>
